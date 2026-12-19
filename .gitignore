@@ -1,0 +1,14 @@
+# Backend (build do Maven)
+target/
+
+# Frontend (dependências e build do Vite)
+node_modules/
+dist/
+
+# Segredos
+.env
+
+# Dados brutos (as amostras pequenas são versionadas)
+data/**/*.csv
+data/**/*.zip
+!data/amostras/*.csv
