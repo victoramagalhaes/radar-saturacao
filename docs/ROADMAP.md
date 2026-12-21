@@ -15,9 +15,9 @@ Fora da v1: bairros, mapas, IA, login, tempo real.
 **Objetivo:** Spring Boot rodando, conectado a um Postgres em Docker, e um React chamando a API.
 **Conceitos:** estrutura de um projeto Spring, injeção de dependência, `application.yml` e profiles, Docker Compose.
 
-- [ ] Criar o repositório no GitHub com README, licença MIT e `.gitignore`
-- [ ] Gerar o backend no Spring Initializr (Web, Data JPA, PostgreSQL, Flyway, Validation, Actuator)
-- [ ] Criar o `docker-compose.yml` com o Postgres
+- [x] Criar o repositório no GitHub com README, licença MIT e `.gitignore`
+- [x] Gerar o backend no Spring Initializr (Web, Data JPA, PostgreSQL, Flyway, Validation, Actuator)
+- [x] Criar o `docker-compose.yml` com o Postgres
 - [ ] Fazer um endpoint `GET /api/health` e testá-lo com um arquivo `.http`
 - [ ] Criar o frontend com Vite (React + TypeScript) e mostrar a resposta do health na tela
 
